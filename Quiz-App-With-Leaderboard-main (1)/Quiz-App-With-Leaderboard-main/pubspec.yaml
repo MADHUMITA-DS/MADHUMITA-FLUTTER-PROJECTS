@@ -1,0 +1,49 @@
+name: quiz_leaderboard
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.9.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  shared_preferences: ^2.5.3
+  image_picker: ^1.1.2 
+  permission_handler: ^11.3.1
+  confetti: ^0.7.0 
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+  flutter_launcher_icons: any
+  flutter_native_splash: any   # 👈 added splash package
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/icon/app_icon.png   # 👈 make sure this file exists
+
+# -------------------------------
+# APP ICON CONFIG
+# -------------------------------
+flutter_icons:
+  android: true
+  ios: true
+  image_path: "assets/icon/app_icon.png"
+  adaptive_icon_background: "#ffffff"   # 👈 background for adaptive icons
+  adaptive_icon_foreground: "assets/icon/app_icon.png"
+
+# -------------------------------
+# SPLASH SCREEN CONFIG
+# -------------------------------
+flutter_native_splash:
+  color: "#673AB7"              # 👈 purple background (can change to gradient later)
+  image: assets/icon/app_icon.png
+  android: true
+  ios: true
