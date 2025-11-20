@@ -1,0 +1,48 @@
+name: memory_game
+description: "A modern Flutter memory game with offline/online modes, chat, achievements, trophies, and music."
+publish_to: "none"
+
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.8.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # 🎨 UI / State Management
+  cupertino_icons: ^1.0.8
+  provider: ^6.1.5
+
+  # 🌐 Online / Offline Detection
+  connectivity_plus: ^6.1.5
+
+  # 🎵 Audio + Vibration
+  audioplayers: ^5.2.1
+  vibration: ^3.1.3
+
+  # 💾 Local Storage
+  shared_preferences: ^2.5.3
+
+  # 🎉 Animations & Effects
+  confetti: ^0.8.0
+  lottie: ^3.1.3   # for trophy / blast animations
+
+  # 📱 Responsive Layout (Mobile + Desktop)
+  flutter_screenutil: ^5.9.3
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/animations/confetti.json
+    - assets/audio/bg_music.mp3
+    - assets/audio/flip.mp3
+    - assets/audio/match.mp3
+    - assets/audio/win.mp3

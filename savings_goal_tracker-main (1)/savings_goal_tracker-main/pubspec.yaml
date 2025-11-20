@@ -1,0 +1,35 @@
+name: savings_goal_tracker
+description: A Savings Goal Tracker app.
+publish_to: 'none' # Prevents accidental publishing to pub.dev
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.5
+  lottie: ^2.4.0 # Necessary for running Lottie animations
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^2.0.0
+
+# ----------------- FLUTTER CONFIGURATION -----------------
+flutter:
+  uses-material-design: true
+
+  # 🎯 CORRECTION/BEST PRACTICE: Declare the entire directory for images.
+  # This makes adding new images in 'assets/images/' easier, 
+  # as you won't need to update pubspec.yaml every time.
+  assets:
+    - assets/images/
+    - assets/images/bg_dashboard.png
+    # If you later decide to add a folder for animations, 
+    # you would add it here:
+    # - assets/animations/
+
+# ----------------- END OF FILE -----------------

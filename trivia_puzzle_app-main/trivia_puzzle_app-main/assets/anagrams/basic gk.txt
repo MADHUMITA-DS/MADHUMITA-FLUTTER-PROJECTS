@@ -1,0 +1,30 @@
+// assets/anagrams/basic gk.txt
+Word: Capital
+Hint: City that serves as the seat of government
+
+Word: Democracy
+Hint: Government by the people
+
+Word: Continent
+Hint: Large landmass on Earth
+
+Word: Equator
+Hint: Imaginary line dividing Earth into hemispheres
+
+Word: Geology
+Hint: Study of rocks and Earth
+
+Word: History
+Hint: Study of past events
+
+Word: Monument
+Hint: Structure built to commemorate something
+
+Word: Asteroid
+Hint: Small rocky body orbiting the sun
+
+Word: Tornado
+Hint: Violent rotating column of air
+
+Word: Senator
+Hint: Member of legislative assembly

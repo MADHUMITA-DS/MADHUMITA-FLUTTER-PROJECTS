@@ -1,0 +1,4 @@
+<key>NSCameraUsageDescription</key>
+<string>We need camera access for video calls.</string>
+<key>NSMicrophoneUsageDescription</key>
+<string>We need microphone access for calls.</string>

@@ -1,0 +1,30 @@
+// assets/riddles/basic gk.txt
+Question: I am the capital of France. What am I?
+Answer: Paris
+
+Question: Which planet is known as the Red Planet?
+Answer: Mars
+
+Question: How many continents are there?
+Answer: Seven
+
+Question: What is the smallest country in the world?
+Answer: Vatican City
+
+Question: Which is the largest ocean on Earth?
+Answer: Pacific Ocean
+
+Question: How many sides does a hexagon have?
+Answer: Six
+
+Question: What is the capital of Japan?
+Answer: Tokyo
+
+Question: Which country has the most population?
+Answer: India
+
+Question: What is the chemical symbol for Gold?
+Answer: Au
+
+Question: Which mountain is the highest in the world?
+Answer: Mount Everest
