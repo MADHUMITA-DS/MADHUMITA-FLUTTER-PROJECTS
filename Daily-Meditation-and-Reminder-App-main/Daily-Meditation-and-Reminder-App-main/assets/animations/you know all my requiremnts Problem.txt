@@ -1,0 +1,27 @@
+you know all my requiremnts Problem Statement for University Issue Management System
+Universities often face operational, academic, and infrastructure-related issues reported by students, faculty, or administrative staff. At present, the reporting and resolution process for such issues is largely manual, fragmented across departments, and lacks transparency. This results in delayed responses, unresolved complaints, and reduced trust in the system of grievance handling. Furthermore, without a structured platform, it becomes difficult for administrators to track, prioritize, and resolve issues efficiently.
+To address these challenges, a web-based Issue Management System is proposed that provides a centralized platform for reporting, tracking, and resolving issues raised within the university. The system will ensure transparency, accountability, and timely resolution by involving all stakeholders with well-defined roles and privileges.
+The system will support the following types of users with specific responsibilities:
+Admin
+•	Create and manage user accounts across departments.
+•	Assign issues to concerned authorities for resolution.
+•	Monitor overall issue status and generate reports on complaints, resolutions, and response times.
+•	Maintain system security, access privileges, and data integrity.
+Principal
+•	Access consolidated issue reports across all departments.
+•	Monitor resolution trends and intervene in critical or unresolved cases.
+•	Ensure accountability in issue-handling processes at the university level.
+Head of Department (HOD)
+•	Receive department-specific issues raised by students or faculty.
+•	Assign and track issue resolution within their department.
+•	Communicate resolution progress and close issues once addressed.
+Faculty/Staff
+•	Report academic or administrative issues affecting their teaching or departmental operations.
+•	Access and track the resolution status of issues they raise.
+•	Provide input or feedback once an issue is resolved.
+Students
+•	Submit issues or complaints related to academics, infrastructure, facilities, or other university services.
+•	Track the progress of their submitted issues in real time.
+•	Receive updates and notifications when their issues are addressed or resolved.
+The system must ensure role-based access control, transparent workflows, and timely notifications for all stakeholders. It should also provide analytical reports for administrators to identify recurring problems and improve institutional efficiency.
+By implementing this issue management system, the university can create a centralized, transparent, and efficient platform for grievance redressal, thereby enhancing student satisfaction, faculty support, and institutional accountability.  wanna create a new project ,dynamic web project,to execute in eclipse,i want in advanced level,with database jdbc to filter api,web xml,and many more functionings with more advanced features like file uploads and even more,i want highly advanced project,generate a file ,so that i can import directly in eclipse,highly advanced one with lot of features,admin port 8007,http/1.1 8082,host name root,password 061826,context name and database name should be IssueManagementSystem,also include all this kind of lib files /IssueManage/src/webapp/WEB-INF/lib/jakarta.servlet.jsp.jstl-3.0.1.jar,/IssueManage/src/webapp/WEB-INF/lib/jakarta.servlet.jsp.jstl-api-3.0.1.jar,/IssueManage/src/webapp/WEB-INF/lib/mysql-connector-j-9.4.0.jar,

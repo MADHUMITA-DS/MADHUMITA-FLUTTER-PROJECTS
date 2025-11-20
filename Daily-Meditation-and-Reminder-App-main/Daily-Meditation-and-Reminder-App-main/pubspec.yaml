@@ -1,0 +1,30 @@
+name: peacepulse
+description: PeacePulse — Advanced meditation & yoga Flutter app (starter)
+version: 0.1.0
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  provider: ^6.1.2
+  shared_preferences: ^2.3.2
+  flutter_local_notifications: ^17.2.3
+  file_picker: ^8.1.2
+  audioplayers: ^6.5.1
+  lottie: ^3.3.1
+  permission_handler: ^12.0.1
+  android_alarm_manager_plus: ^4.0.8
+  timezone: ^0.9.3
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/animations/
+    - assets/audios/

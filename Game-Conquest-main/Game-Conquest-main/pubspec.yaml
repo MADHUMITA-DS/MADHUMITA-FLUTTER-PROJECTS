@@ -1,0 +1,58 @@
+name: gameconquest
+description: A Flutter gaming platform app for AI challenges
+
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  # UI & Navigation
+  cupertino_icons: ^1.0.2
+  
+  # State Management
+  provider: ^6.0.5
+  
+  # Animations
+  animations: ^2.0.7
+  lottie: ^3.0.0
+  
+  # HTTP & Data
+  http: ^1.1.0
+  shared_preferences: ^2.2.2
+  
+  # Utilities
+  intl: ^0.18.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+  
+  # Assets
+  assets:
+  - assets/images/games/
+  - assets/icons/
+  - assets/animations/
+
+  
+  # Custom fonts (optional)
+  fonts:
+    - family: Inter
+      fonts:
+        - asset: assets/fonts/Inter-Regular.ttf
+        - asset: assets/fonts/Inter-Medium.ttf
+          weight: 500
+        - asset: assets/fonts/Inter-SemiBold.ttf
+          weight: 600
+        - asset: assets/fonts/Inter-Bold.ttf
+          weight: 700

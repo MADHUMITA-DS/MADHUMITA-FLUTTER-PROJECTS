@@ -1,0 +1,82 @@
+name: auction_app
+description: A professional real-time auction application
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.5.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  
+  # Utilities - Time formatting
+  timeago: ^3.6.1
+  
+  # State Management
+  flutter_riverpod: ^2.4.9
+  riverpod_annotation: ^2.3.3
+  
+  # Firebase - Latest stable versions
+  firebase_core: ^3.6.0
+  firebase_auth: ^5.3.1
+  cloud_firestore: ^5.4.4
+  firebase_storage: ^12.3.4
+  
+  # Authentication - Social Sign-In
+  google_sign_in: ^6.2.1
+  flutter_facebook_auth: ^7.1.1
+  sign_in_with_apple: ^6.1.2
+  
+  # Navigation
+  go_router: ^14.3.0
+  
+  # UI Components
+  getwidget: ^4.0.0
+  cached_network_image: ^3.4.1
+  smooth_page_indicator: ^1.2.0
+  
+  # Animations
+  lottie: ^3.1.2
+  rive: ^0.13.13
+  flutter_staggered_animations: ^1.1.1
+  
+  # Utilities
+  intl: ^0.19.0
+  image_picker: ^1.1.2
+  video_player: ^2.9.1
+  connectivity_plus: ^6.0.5
+  shared_preferences: ^2.3.2
+  path_provider: ^2.1.4
+  uuid: ^4.5.1
+  flutter_image_compress: ^2.3.0
+  
+  # Icons
+  cupertino_icons: ^1.0.8
+  http: ^1.5.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+  riverpod_generator: ^2.4.3
+  build_runner: ^2.4.13
+  riverpod_lint: ^2.3.13
+
+flutter:
+  uses-material-design: true
+  
+  assets:
+    - assets/images/
+    - assets/animations/
+    - assets/icons/
+  
+  # Uncomment and add custom fonts if needed
+  # fonts:
+  #   - family: Poppins
+  #     fonts:
+  #       - asset: assets/fonts/Poppins-Regular.ttf
+  #       - asset: assets/fonts/Poppins-Bold.ttf
+  #         weight: 700

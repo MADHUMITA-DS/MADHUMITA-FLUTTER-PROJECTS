@@ -1,0 +1,4 @@
+Replace with Lottie JSON files. Example names:
+- lord_of_the_dance.json
+- deep_breathing.json
+- warrior_pose.json

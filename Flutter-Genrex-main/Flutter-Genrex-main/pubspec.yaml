@@ -1,0 +1,36 @@
+name: genrex
+description: A beautiful music discovery app with Jamendo API integration
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # State Management
+  provider: ^6.1.1
+
+  # HTTP Requests
+  http: ^1.1.0
+
+  # Audio Player - Plays online streams
+  audioplayers: ^6.5.1
+  audioplayers_android: ^5.2.1
+  audioplayers_darwin: ^6.3.0
+  audioplayers_linux: ^4.2.1
+  audioplayers_web: ^5.1.1
+  audioplayers_windows: ^4.2.1
+
+  # UI
+  cupertino_icons: ^1.0.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
